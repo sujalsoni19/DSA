@@ -24,7 +24,7 @@ public class Subset2 {
                 if (j > 0 && nums[j] == nums[j - 1])
                     start = end + 1;
 
-                end = outer.size() - 1;
+                end = n - 1;
 
                 for (int i = start; i <= end; i++) {
                     List<Integer> inner = new ArrayList<>(outer.get(i));
